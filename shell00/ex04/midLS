@@ -1,0 +1,3 @@
+ls -lAt --ignore=".*" --format=comma --indicator-style=slash
+
+
